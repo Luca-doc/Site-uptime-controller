@@ -1,6 +1,3 @@
------BEGIN PGP SIGNED MESSAGE-----
-Hash: SHA512
-
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import asdict, dataclass
 from datetime import datetime, timezone
@@ -89,13 +86,3 @@ if __name__ == "__main__":
     with open("uptime_report.json", "w", encoding="utf-8") as f:
         json.dump([asdict(r) for r in report], f, indent=4, ensure_ascii=False)
     print("\nReport salvato in 'uptime_report.json'")
-
------BEGIN PGP SIGNATURE-----
-
-wrsEARYKAG0FgmsQgYoJEGk+RdxQv29tRRQAAAAAABwAIHNhbHRAbm90YXRp
-b25zLm9wZW5wZ3Bqcy5vcmfuhKfEGXgyNjaCLHsDNuuVUuYFNu/6T+Bs8VCq
-+pt8lRYhBKvM1XApJFO5swRoPGk+RdxQv29tAADzFQD/aip+1IFLs4k9s84e
-4zN/FdGS8ozYDeQduw8SWw2RQesBANXMenpIEYMzKQRn2jpDDsvfxpM5eZD2
-IDhH4vhA8aoP
-=Bnor
------END PGP SIGNATURE-----
